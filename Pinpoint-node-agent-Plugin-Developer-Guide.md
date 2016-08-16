@@ -51,11 +51,11 @@ cd pinpoint/agent/plugins/[core or user]; mkdir -p ${pluginName}
 
         * Plain method
             
-            [sample1]()
+            [sample1](https://github.com/peaksnail/pinpoint-node-agent-plugin-sample/tree/master/sample1)
 
         * Continue trace
 
-            [sample2]()
+            [sample2](https://github.com/peaksnail/pinpoint-node-agent-plugin-sample/tree/master/sample2)
 
         * Top level method of a node
 
@@ -67,11 +67,11 @@ cd pinpoint/agent/plugins/[core or user]; mkdir -p ${pluginName}
 
                 [pinpoint continue transaction](https://github.com/naver/pinpoint/wiki/Pinpoint-Plugin-Developer-Guide#222-continue-transaction)
 
-                [sample3]()
+                [sample3](https://github.com/peaksnail/pinpoint-node-agent-plugin-sample/tree/master/sample3)
 
         *  Methods invoking a remote node
             
-            [sample4]()
+            [sample4](https://github.com/peaksnail/pinpoint-node-agent-plugin-sample/tree/master/sample4)
 
 * deploy
 
